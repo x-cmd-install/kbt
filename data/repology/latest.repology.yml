@@ -111,7 +111,7 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: kbt
   visiblename: kbt
   version: 2.1.0
@@ -122,14 +122,14 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: kbt
-  binname: kbt
   visiblename: kbt
   version: 2.1.0
-  origversion: 2.1.0-1
+  origversion: null
   status: newest
   summary: Keyboard tester in terminal
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
